@@ -142,6 +142,7 @@ bool RMFT2::streamStatus(Print * stream) {
           bool hideDelay = false;
           switch(GET_OPCODE) {
               case OPCODE_RESERVE:
+              case OPCODE_SRESERVE:
                 StringFormatter::send(stream,F(" WAIT RESERVE %d"),operand);
                 hideDelay=true;
                 break;

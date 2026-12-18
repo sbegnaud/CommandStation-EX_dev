@@ -673,6 +673,11 @@
 #define RESERVE(token_id)
 ///brief Waits for token for block. If not available immediately, current task loco is stopped.
 
+#define SRESERVE(token_id)
+///brief Like RESERVE, but if the token is not available the current task loco is stopped normally (speed 0) instead of emergency stopped.
+///see RESERVE
+///param token_id 0..255
+
 #define RESET(vpin, count...)
 ///brief Sets output pin LOW
 ///see SET
